@@ -4,27 +4,21 @@ Tài liệu này giúp bạn đi từ số 0 đến những đơn hàng đầu t
 
 ---
 
-## Phần 1: 4 bước cài đặt 1 lần trước khi đi chào khách (15 phút)
+## Phần 1: Đã hoàn tất cài đặt & đưa web lên mạng (Live 24/7)
 
-### Bước 1: Kích hoạt thông báo khách 24/7 (kể cả khi tắt máy tính)
-1. Vào https://web3forms.com/ -> nhập địa chỉ Email bạn đang dùng trên điện thoại -> bấm **Create your Access Key**.
-2. Mở Email -> copy chuỗi `access_key` (dạng `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`).
-3. Mở file `assets/site-config.js` trong thư mục `d:\Tr_Hiuz\KT` và điền 3 dòng:
-   - `web3formsKey`: dán key vừa lấy.
-   - `zaloUrl`: `https://zalo.me/<so-dien-thoai-cua-ban>`
-   - `facebookUrl`: `https://m.me/<username-facebook-cua-ban>`
-4. Bật thông báo Gmail / Zalo / Messenger trên điện thoại. Từ lúc này, bất kỳ ai điền form trên web đều báo chuông ngay lập tức 24/7.
+- **Trang chủ tiếng Việt**: https://tr-hieu205.github.io/trhiuz-web/
+- **Trang chủ tiếng Anh**: https://tr-hieu205.github.io/trhiuz-web/en/
+- **3 trang mẫu Việt**:
+  - Cà phê: https://tr-hieu205.github.io/trhiuz-web/demos/cafe/index.html
+  - Tiệm bánh: https://tr-hieu205.github.io/trhiuz-web/demos/bakery/index.html
+  - Cửa hàng: https://tr-hieu205.github.io/trhiuz-web/demos/shop/index.html
+- **Kênh nhận thông báo khách**:
+  - Form báo giá gửi về email qua Web3Forms 24/7 (`assets/site-config.js`)
+  - Zalo & WhatsApp (`0559898122`) + Facebook (`https://www.facebook.com/nguyen.th.19092005/`)
 
-### Bước 2: Đưa web lên mạng miễn phí (chọn 1 trong 2 cách)
-- **Cách 1 (1 lệnh GitHub Pages bằng tài khoản GitHub đã đăng nhập sẵn của bạn)**:
-  ```powershell
-  powershell -ExecutionPolicy Bypass -File .\tools\setup-and-deploy.ps1 -Web3FormsKey "<KEY>" -ZaloPhone "<SDT>" -FacebookUsername "<FB>" -WhatsAppNumber "<SDT>" -Deploy
-  ```
-- **Cách 2 (Kéo thả không dùng lệnh)**: Kéo thả cả thư mục `d:\Tr_Hiuz\KT` lên https://app.netlify.com/drop hoặc đẩy lên GitHub rồi nối với https://vercel.com/ (miễn phí, có HTTPS sẵn).
-- Sau khi deploy, lưu lại đường link bản Việt (`.../`) và bản Anh (`.../en/`).
-
-### Bước 3: Kiểm tra thực tế
-Mở link web bằng chính điện thoại của bạn -> điền thử Form báo giá -> xác nhận thấy Email báo về điện thoại trong 5 giây -> bấm thử nút Zalo và Messenger.
+### Việc kiểm tra thực tế 1 lần (2 phút)
+Mở https://tr-hieu205.github.io/trhiuz-web/ bằng điện thoại -> điền thử Form báo giá -> xác nhận thấy Email báo về Gmail trong vài giây -> bấm thử nút Zalo và Facebook.
+*(Nếu muốn cập nhật lại số điện thoại/key sau này, sửa `assets/site-config.js` rồi chạy `powershell -ExecutionPolicy Bypass -File .\tools\setup-and-deploy.ps1 -Deploy`.)*
 
 ---
 
@@ -41,7 +35,7 @@ Mỗi ngày đăng 1–2 bài chia sẻ thật, không spam cùng lúc nhiều n
 > - Gắn sẵn nút Zalo, Messenger và Form báo khách qua Email 24/7
 > - Bàn giao toàn bộ mã nguồn
 >
-> Mình có làm sẵn 3 trang mẫu chạy thật ở link dưới bình luận để mọi người bấm xem thử.
+> Mình có làm sẵn 3 trang mẫu chạy thật tại https://tr-hieu205.github.io/trhiuz-web/#demos để mọi người bấm xem thử.
 > Tuần này mình nhận 2 slot giá mở hàng 1.500.000đ trọn gói. Anh/chị nào cần cứ bình luận ngành hàng, mình dựng trước bản nháp trang đầu gửi xem trong 24h, ưng bố cục mới làm tiếp ạ.
 
 ### Mẫu tin nhắn chào trực tiếp (Cold Outreach — gửi 10–15 shop/ngày)
@@ -49,7 +43,7 @@ Tìm các quán cafe, tiệm bánh, spa, nha khoa có fanpage đẹp nhưng chư
 
 > Chào shop [Tên Shop], mình vừa xem trang bên mình thấy hình ảnh sản phẩm rất chỉnh chu, nhưng chưa thấy link website tổng hợp menu/bảng giá để khách xem nhanh và đặt lịch.
 >
-> Mình chuyên làm Landing Page gọn nhẹ mở mượt trên điện thoại (gắn sẵn nút Zalo/Messenger, không tốn phí hosting hàng tháng). Mình gửi kèm 1 trang mẫu mình vừa làm cho ngành [Cà phê/Tiệm bánh/Cửa hàng]: [Dán link demo].
+> Mình chuyên làm Landing Page gọn nhẹ mở mượt trên điện thoại (gắn sẵn nút Zalo/Facebook, không tốn phí hosting hàng tháng). Mình gửi kèm 1 trang mẫu mình vừa làm cho ngành [Cà phê/Tiệm bánh/Cửa hàng]: https://tr-hieu205.github.io/trhiuz-web/#demos
 >
 > Nếu bên mình quan tâm, mình có thể dựng thử miễn phí 1 bản nháp trang đầu bằng ảnh của shop để bên mình xem trước, ưng mới tính chuyện hợp tác ạ.
 

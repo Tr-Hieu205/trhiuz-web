@@ -18,7 +18,7 @@ Unlike bloated page-builder sites that load slowly on 4G, every site I deliver:
 - Connects directly to your inbox via Web3Forms or custom forms (no monthly hosting fees required on Vercel, Cloudflare Pages, or GitHub Pages)
 - Ships with clean source files so you own everything
 
-Portfolio & live industry demos: `[DAN LINK TRANG /en/index.html CUA BAN]`
+Portfolio & live industry demos: `https://tr-hieu205.github.io/trhiuz-web/en/`
 
 ---
 
@@ -49,7 +49,7 @@ Portfolio & live industry demos: `[DAN LINK TRANG /en/index.html CUA BAN]`
 ### Mau A: Khach can Landing Page cho quan an / tiem banh / cua hang nho
 > Hi [Client Name],
 >
-> I built three working storefront demos for cafes, bakeries, and product shops that load cleanly on phones with zero plugin bloat: [LINK /en/index.html#demos]
+> I built three working storefront demos for cafes, bakeries, and product shops that load cleanly on phones with zero plugin bloat: https://tr-hieu205.github.io/trhiuz-web/en/#demos
 >
 > For [Business Name], I can deliver a working first draft of your landing page within 24 hours so you can inspect the layout and mobile view before finalizing details. Every page ships with WebP-optimized photos, clear pricing/menu rows, and a contact form wired straight to your email with $0 monthly hosting on Vercel or Cloudflare Pages.
 >
@@ -60,7 +60,7 @@ Portfolio & live industry demos: `[DAN LINK TRANG /en/index.html CUA BAN]`
 >
 > Looked at your note about mobile layout issues and slow loading. Most speed bottlenecks on landing pages come from uncompressed assets and oversized CSS/JS bundles.
 >
-> I can audit the breakpoints from 320px to 1440px, convert media to responsive WebP, and deliver clean semantic markup within 48 hours. Happy to show you a quick sample structure first—here is how my recent builds handle mobile spacing and forms: [LINK /en/index.html]
+> I can audit the breakpoints from 320px to 1440px, convert media to responsive WebP, and deliver clean semantic markup within 48 hours. Happy to show you a quick sample structure first—here is how my recent builds handle mobile spacing and forms: https://tr-hieu205.github.io/trhiuz-web/en/
 >
 > What URL should I check first?
 
@@ -69,7 +69,7 @@ Portfolio & live industry demos: `[DAN LINK TRANG /en/index.html CUA BAN]`
 >
 > I specialize in clean front-end builds (HTML/CSS/JS and Next.js) focused on fast first paint, accessible forms, and straightforward handover without vendor lock-in.
 >
-> My workflow gives you a testable preview link in 24 hours, full responsive checks across phone and desktop viewports, and complete repository ownership at handover. Live examples here: [LINK /en/index.html]
+> My workflow gives you a testable preview link in 24 hours, full responsive checks across phone and desktop viewports, and complete repository ownership at handover. Live examples here: https://tr-hieu205.github.io/trhiuz-web/en/
 >
 > If you send your target launch date and key sections, I will map out the exact milestone schedule today.
 
