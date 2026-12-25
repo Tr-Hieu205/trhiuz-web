@@ -59,22 +59,22 @@ try {
   }
 
   $owner = (gh api user --jq ".login").Trim()
+  if ($LASTEXITCODE -ne 0 -or -not $owner) { throw "Failed to query GitHub user." }
   $repoFull = "$owner/$RepoName"
-  $exists = $true
-  try {
-    gh repo view $repoFull | Out-Null
-  } catch {
-    $exists = $false
-  }
+
+  gh repo view $repoFull 2>$null | Out-Null
+  $exists = ($LASTEXITCODE -eq 0)
 
   if (-not $exists) {
     gh repo create $RepoName --public --source . --remote origin --push
+    if ($LASTEXITCODE -ne 0) { throw "gh repo create failed." }
   } else {
     $remotes = git remote
     if (-not ($remotes -contains "origin")) {
       git remote add origin "https://github.com/$repoFull.git"
     }
     git push -u origin main
+    if ($LASTEXITCODE -ne 0) { throw "git push failed." }
   }
 
   $pagesBody = @{
@@ -84,11 +84,14 @@ try {
     }
   } | ConvertTo-Json -Compress
 
-  try {
+  gh api -X GET "repos/$repoFull/pages" 2>$null | Out-Null
+  $pagesEnabled = ($LASTEXITCODE -eq 0)
+  if (-not $pagesEnabled) {
     $pagesBody | gh api -X POST "repos/$repoFull/pages" --input - | Out-Null
-  } catch {
+  } else {
     $pagesBody | gh api -X PUT "repos/$repoFull/pages" --input - | Out-Null
   }
+  if ($LASTEXITCODE -ne 0) { throw "Enabling GitHub Pages failed." }
 
   Write-Output "DEPLOYED: https://$($owner.ToLower()).github.io/$RepoName/"
   Write-Output "EN_URL:   https://$($owner.ToLower()).github.io/$RepoName/en/"
