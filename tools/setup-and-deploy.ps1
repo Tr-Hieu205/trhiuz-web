@@ -62,36 +62,42 @@ try {
   if ($LASTEXITCODE -ne 0 -or -not $owner) { throw "Failed to query GitHub user." }
   $repoFull = "$owner/$RepoName"
 
-  gh repo view $repoFull 2>$null | Out-Null
-  $exists = ($LASTEXITCODE -eq 0)
+  $prevErr = $ErrorActionPreference
+  $ErrorActionPreference = "Continue"
+  try {
+    & cmd /c "gh repo view $repoFull >nul 2>nul"
+    $exists = ($LASTEXITCODE -eq 0)
 
-  if (-not $exists) {
-    gh repo create $RepoName --public --source . --remote origin --push
-    if ($LASTEXITCODE -ne 0) { throw "gh repo create failed." }
-  } else {
-    $remotes = git remote
-    if (-not ($remotes -contains "origin")) {
-      git remote add origin "https://github.com/$repoFull.git"
+    if (-not $exists) {
+      gh repo create $RepoName --public --source . --remote origin --push
+      if ($LASTEXITCODE -ne 0) { throw "gh repo create failed." }
+    } else {
+      $remotes = git remote
+      if (-not ($remotes -contains "origin")) {
+        git remote add origin "https://github.com/$repoFull.git"
+      }
+      git push -u origin main
+      if ($LASTEXITCODE -ne 0) { throw "git push failed." }
     }
-    git push -u origin main
-    if ($LASTEXITCODE -ne 0) { throw "git push failed." }
-  }
 
-  $pagesBody = @{
-    source = @{
-      branch = "main"
-      path   = "/"
+    $pagesBody = @{
+      source = @{
+        branch = "main"
+        path   = "/"
+      }
+    } | ConvertTo-Json -Compress
+
+    & cmd /c "gh api -X GET repos/$repoFull/pages >nul 2>nul"
+    $pagesEnabled = ($LASTEXITCODE -eq 0)
+    if (-not $pagesEnabled) {
+      $pagesBody | gh api -X POST "repos/$repoFull/pages" --input - | Out-Null
+    } else {
+      $pagesBody | gh api -X PUT "repos/$repoFull/pages" --input - | Out-Null
     }
-  } | ConvertTo-Json -Compress
-
-  gh api -X GET "repos/$repoFull/pages" 2>$null | Out-Null
-  $pagesEnabled = ($LASTEXITCODE -eq 0)
-  if (-not $pagesEnabled) {
-    $pagesBody | gh api -X POST "repos/$repoFull/pages" --input - | Out-Null
-  } else {
-    $pagesBody | gh api -X PUT "repos/$repoFull/pages" --input - | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw "Enabling GitHub Pages failed." }
+  } finally {
+    $ErrorActionPreference = $prevErr
   }
-  if ($LASTEXITCODE -ne 0) { throw "Enabling GitHub Pages failed." }
 
   Write-Output "DEPLOYED: https://$($owner.ToLower()).github.io/$RepoName/"
   Write-Output "EN_URL:   https://$($owner.ToLower()).github.io/$RepoName/en/"
