@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-type="place" data-radius="soft" data-ground="sand" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f2e8">
+<title>Hearth &amp; Rye — Stone-Oven Sourdough Bakery (Live Demo)</title>
+<meta name="description" content="Sample bakery landing page featuring daily oven schedule, loaf sizes, and pre-order CTA.">
+<link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Manrope:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/system.css">
+<link rel="stylesheet" href="../../../assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f7f2e8;
+  --p-surface: #ece3d2;
+  --p-ink: #27211a;
+  --p-ink-2: #615445;
+  --p-line: rgba(39, 33, 26, .14);
+  --p-action: #8c4a1c;
+  --p-action-ink: #f7f2e8;
+  --f-display: 'Lora', Georgia, serif;
+  --f-text: 'Manrope', system-ui, sans-serif;
+}
+.demo-banner { background: var(--p-ink); color: var(--p-bg); font-size: 0.88rem; padding: 10px 16px; text-align: center; }
+.demo-banner a { color: #f5d8bd; text-decoration: underline; margin-left: 8px; }
+.photo-box { border-radius: 14px; overflow: hidden; background: var(--p-surface); aspect-ratio: 4/3; }
+.photo-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bake-table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+.bake-table th, .bake-table td { text-align: left; padding: 14px 8px; border-bottom: 1px solid var(--p-line); }
+.bake-table th { font-weight: 600; color: var(--p-ink-2); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="demo-banner">
+  Live bakery demo built by TrHiuz Web. <a href="../../index.html?demo=bakery#contact">Order a site like this</a>
+</div>
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#">Hearth &amp; Rye</a>
+    <nav class="nav__links" aria-label="Primary navigation">
+      <div class="nav__item"><a class="nav__link" href="#schedule">Oven schedule</a></div>
+      <div class="nav__item"><a class="nav__link" href="#ferment">Slow ferment</a></div>
+      <div class="nav__item"><a class="nav__link" href="#preorder">Pre-order</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="../../index.html?demo=bakery#contact">Order this layout</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="section hero hero--split">
+    <div class="wrap grid">
+      <div class="span-6 stack-5 hero__copy">
+        <h1>Cold-fermented sourdough loaves baked on stone at 7:00 AM</h1>
+        <p class="t-lead">Organic stone-milled flour, filtered water, sea salt, and wild starter. Zero commercial yeast or dough conditioners.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#schedule">See oven times &amp; prices</a>
+          <a class="btn btn--ghost" href="#preorder">Reserve a loaf</a>
+        </div>
+      </div>
+      <div class="span-6">
+        <div class="photo-box">
+          <img src="../../../assets/img/photo-m33603672-1200.webp" width="1200" height="795" alt="Caraway-seeded rye loaves on a stone bread oven floor" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="schedule">
+    <div class="wrap stack-5">
+      <div class="section-head">
+        <h2>Daily oven schedule</h2>
+        <p class="t-lead">Each batch yields 18 loaves. Orders placed before 6:00 PM are reserved for next-morning pickup.</p>
+      </div>
+      <table class="bake-table">
+        <thead>
+          <tr><th>Time</th><th>Bread</th><th>Weight</th><th>Price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>07:00 AM</td><td>Country Sourdough (crusty, open crumb)</td><td>750g</td><td>$8.50</td></tr>
+          <tr><td>07:30 AM</td><td>Seeded Dark Rye with pumpkin &amp; walnut</td><td>700g</td><td>$9.50</td></tr>
+          <tr><td>09:00 AM</td><td>Traditional Baguette</td><td>300g</td><td>$4.25</td></tr>
+          <tr><td>02:00 PM</td><td>Weekend Box (1 Sourdough + 2 Baguettes + cultured butter)</td><td>3-item box</td><td>$18.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="ferment">
+    <div class="wrap grid">
+      <div class="span-6">
+        <div class="photo-box">
+          <img src="../../../assets/img/photo-m37164269-1200.webp" width="1200" height="896" alt="Rye dough rising in coiled straw proving baskets" loading="lazy">
+        </div>
+      </div>
+      <div class="span-5 start-8 stack-4">
+        <h2>18 hours in rattan baskets</h2>
+        <p class="t-lead">Slow overnight proofing develops deeper flavor and keeps loaves fresh for three days at room temperature.</p>
+        <div class="photo-box">
+          <img src="../../../assets/img/photo-m33603558-1200.webp" width="1200" height="795" alt="Tray of round seeded loaves baking inside a stone oven" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="preorder">
+    <div class="wrap stack-4">
+      <h2>Reserve tomorrow's batch</h2>
+      <p class="t-lead">Message your loaf choice and pickup time. Local morning delivery available within 5 miles.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="../../index.html?demo=bakery#contact">Build this site for your bakery</a>
+        <a class="btn btn--ghost" href="../../index.html#demos">Back to portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="../../../assets/system.js"></script>
+</body>
+</html>

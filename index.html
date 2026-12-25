@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="vi" data-type="service" data-radius="soft" data-ground="sand" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#f7f3ec">
+<title>TrHiuz Web: Thiết kế Landing Page và website bán hàng trong 3 ngày</title>
+<meta name="description" content="Thiết kế và lập trình Landing Page, website quán cà phê, tiệm bánh và cửa hàng dịch vụ. Chạy nhanh trên điện thoại, tích hợp Zalo và form báo email 24/7, từ 1.500.000đ.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="assets/moments/pinned-chapters/moment.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<style>
+:root {
+  --p-bg: #f7f3ec; --p-surface: #ede6da; --p-ink: #2a2622; --p-muted: #544d45;
+  --p-accent: #7a4a2c; --p-accent-ink: #ffffff; --p-action: #7a4a2c; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a2622; --p-inv-surface: #36322e; --p-inv-ink: #f7f3ec; --p-inv-muted: #c2bcb4;
+  --p-inv-accent: #f7f3ec; --p-inv-accent-ink: #2a2622; --p-inv-action: #f7f3ec; --p-inv-action-ink: #2a2622;
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.038em;
+}
+.counter__photo {
+  position: relative;
+  overflow: hidden;
+  height: min(440px, var(--ly-fit));
+  border-radius: var(--r-card);
+  background: var(--surface);
+}
+.counter__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.rows .rows__name small {
+  display: block;
+  font-weight: 400;
+  color: var(--ink);
+  font-size: var(--t-small);
+}
+.rows .rows__value {
+  color: var(--ink);
+  font-weight: 500;
+}
+.demo-card {
+  display: grid;
+  gap: var(--s-4);
+  align-content: start;
+}
+.demo-card__media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-card);
+  background: var(--surface);
+}
+.demo-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.demo-card p {
+  margin: 0;
+  color: var(--ink);
+}
+.price-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  padding: var(--s-6);
+  display: grid;
+  gap: var(--s-5);
+  align-content: space-between;
+}
+.price-card--featured {
+  border-color: var(--action);
+  box-shadow: inset 0 0 0 1px var(--action);
+}
+.price-card__num {
+  font-family: var(--font-display);
+  font-size: var(--t-h2);
+  line-height: 1.1;
+  color: var(--ink);
+  margin: var(--s-3) 0 var(--s-2);
+}
+.price-card p {
+  margin: 0;
+  color: var(--ink);
+}
+.channel-list {
+  display: grid;
+  gap: var(--s-3);
+  margin-top: var(--s-4);
+}
+.channel-box {
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-3);
+}
+.channel-box strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 500;
+}
+.channel-box span {
+  font-size: var(--t-small);
+  color: var(--ink);
+}
+.contact-photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  max-height: 220px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  margin-top: var(--s-2);
+}
+.contact-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.faq-stack {
+  display: grid;
+  gap: var(--s-4);
+}
+.faq-stack article {
+  padding-bottom: var(--s-4);
+  border-bottom: 1px solid var(--line);
+}
+.faq-stack article:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.faq-stack p {
+  margin: var(--s-2) 0 0;
+  color: var(--ink);
+}
+.section-body {
+  color: var(--ink);
+}
+@media (max-width: 1023px) {
+  .counter__photo {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin-top: var(--s-6);
+  }
+}
+@media (max-width: 639px) {
+  .hero--split {
+    --hgap: 12px;
+    --hpadb: 12px;
+  }
+  .hero--split .hero__copy > * + * {
+    margin-top: var(--s-3);
+  }
+  .hero--split .hero__lead {
+    font-size: 0.96rem;
+    line-height: 1.45;
+  }
+  .hero--split .hero__media {
+    min-height: 160px;
+  }
+  #services .counter__photo,
+  #faq .counter__photo {
+    height: 150px;
+    aspect-ratio: auto;
+    margin-top: var(--s-3);
+  }
+  .demo-card {
+    gap: 6px;
+  }
+  .demo-card__media {
+    height: 136px;
+    aspect-ratio: auto;
+  }
+  #demos .stack-6,
+  #demos .grid,
+  #pricing .grid,
+  #contact .grid {
+    gap: var(--s-4);
+  }
+  #process .mo-pc__text {
+    gap: var(--s-4);
+  }
+  #process .mo-pc__steps {
+    gap: var(--s-3);
+  }
+  #process .mo-pc__step {
+    gap: 4px;
+  }
+  #process .mo-pc__visual > img {
+    height: 130px;
+    max-height: 130px;
+    aspect-ratio: auto;
+  }
+  .price-visual {
+    height: 125px;
+    aspect-ratio: auto;
+  }
+  .price-card {
+    padding: var(--s-4);
+    gap: var(--s-3);
+  }
+  .price-card .stack-4 {
+    gap: var(--s-2);
+  }
+  .price-card__num {
+    font-size: 1.75rem;
+    margin: 4px 0;
+  }
+  .price-card .checks {
+    gap: 6px;
+    font-size: 0.93rem;
+  }
+  .faq-stack {
+    gap: var(--s-3);
+  }
+  .faq-stack article {
+    padding-bottom: var(--s-3);
+  }
+  .faq-stack p {
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+  .channel-list {
+    gap: var(--s-2);
+    margin-top: var(--s-3);
+  }
+  .channel-box {
+    flex-wrap: wrap;
+    padding: var(--s-3);
+  }
+  .contact-photo {
+    height: 125px;
+    aspect-ratio: auto;
+    max-height: none;
+  }
+  #quote-form .field {
+    gap: 4px;
+  }
+  #quote-form input,
+  #quote-form select,
+  #quote-form textarea {
+    padding: 9px 12px;
+  }
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="square" aria-hidden="true"></span>TrHiuz Web</a>
+    <nav class="nav__links" aria-label="Điều hướng chính">
+      <div class="nav__item"><a class="nav__link" href="#services">Dịch vụ</a></div>
+      <div class="nav__item"><a class="nav__link" href="#demos">Mẫu web</a></div>
+      <div class="nav__item"><a class="nav__link" href="#process">Quy trình</a></div>
+      <div class="nav__item"><a class="nav__link" href="#pricing">Bảng giá</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Hỏi đáp</a></div>
+      <div class="nav__item"><a class="nav__link" href="en/index.html" lang="en">English</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#contact">Nhận báo giá</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Mở menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split ground-base" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Nhận thiết kế website từ 1.500.000đ</p>
+        <h1 id="hero-h">Thiết kế Landing Page gọn nhẹ trong 3 ngày</h1>
+        <p class="hero__lead">Website HTML, CSS, JavaScript hoặc Next.js cho quán cà phê, tiệm bánh và dịch vụ. Mở nhanh trên điện thoại, gắn sẵn Zalo và form báo email 24/7.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#contact">Nhận báo giá</a>
+          <a class="btn btn--secondary" href="#demos">Xem 3 mẫu web</a>
+        </div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <picture data-phone-fill>
+          <source media="(max-width: 639px)" srcset="assets/img/photo-d88-780x975.webp">
+          <img src="assets/img/photo-d88-1280.webp" srcset="assets/img/photo-d88-500.webp 500w, assets/img/photo-d88-960.webp 960w, assets/img/photo-d88-1280.webp 1280w" sizes="(max-width: 639px) 100vw, 50vw" width="1280" height="1750" alt="Đèn bàn gốm men kem dưới ánh nắng chiều trong không gian làm việc tối giản" style="--ly-pos: 50% 50%" fetchpriority="high" data-source="library-057" data-subject="studio-detail">
+        </picture>
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">Bản nháp</span><span>24 giờ</span></div>
+          <div class="ly-float__title">Xem bố cục trên điện thoại trước khi đặt cọc</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section ground-surface" id="services" aria-labelledby="svc-h">
+    <div class="wrap grid">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="svc-h">Bốn hạng mục thiết kế website trọn gói</h2>
+        </div>
+        <ul class="rows">
+          <li>
+            <span class="rows__name">Landing Page bán hàng<small>1 trang chuyển đổi, gắn Zalo và form báo mail</small></span>
+            <span class="rows__value">1.500.000đ</span>
+          </li>
+          <li>
+            <span class="rows__name">Website cửa hàng và dịch vụ<small>Trang chủ, bảng giá, thực đơn, bản đồ chỉ đường</small></span>
+            <span class="rows__value">2.800.000đ</span>
+          </li>
+          <li>
+            <span class="rows__name">Website song ngữ Việt và Anh<small>Next.js hoặc HTML tĩnh, cài tên miền và SEO cơ bản</small></span>
+            <span class="rows__value">4.500.000đ</span>
+          </li>
+          <li>
+            <span class="rows__name">Nâng cấp tốc độ web cũ<small>Tối ưu ảnh WebP, sửa vỡ bố cục iPhone và Android</small></span>
+            <span class="rows__value">1.200.000đ</span>
+          </li>
+        </ul>
+      </div>
+      <div class="span-6 start-7">
+        <div class="counter__photo">
+          <img src="assets/img/photo-c823-960.webp" srcset="assets/img/photo-c823-500.webp 500w, assets/img/photo-c823-960.webp 960w" sizes="(max-width: 1023px) 100vw, 48vw" width="960" height="1371" alt="Các tờ mẫu giấy phác thảo bố cục lưới xếp lớp trên bàn làm việc" loading="lazy" data-source="library-057" data-subject="layout-sheets">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-base" id="demos" aria-labelledby="demo-h">
+    <div class="wrap stack-6">
+      <div class="section-head--split">
+        <div>
+          <h2 id="demo-h">Ba trang web mẫu chạy thực tế</h2>
+          <p class="section-body">Bấm mở từng trang mẫu bên dưới để kiểm tra tốc độ tải, cách trình bày bảng giá và giao diện điện thoại.</p>
+        </div>
+        <a class="link" href="#contact">Đặt làm theo ngành của bạn</a>
+      </div>
+
+      <div class="grid">
+        <article class="span-4 demo-card">
+          <div class="demo-card__media">
+            <img src="assets/img/photo-m61713028-960.webp" srcset="assets/img/photo-m61713028-500.webp 500w, assets/img/photo-m61713028-960.webp 960w" sizes="(max-width: 1023px) 100vw, 31vw" width="960" height="640" alt="Chiết xuất cà phê espresso dùng cho trang mẫu quán cà phê" loading="lazy" data-source="library-057" data-subject="cafe-demo">
+          </div>
+          <h3>Mẫu website quán cà phê rang xay</h3>
+          <p>Trình bày thực đơn kèm giá, quy trình lọc hạt rang và bảng giờ mở cửa tự đánh dấu theo ngày trong tuần.</p>
+          <a class="link" href="demos/cafe/index.html" target="_blank" rel="noopener">Mở trang mẫu Cà phê</a>
+        </article>
+
+        <article class="span-4 demo-card">
+          <div class="demo-card__media">
+            <img src="assets/img/photo-m33603672-1200.webp" sizes="(max-width: 1023px) 100vw, 31vw" width="1200" height="795" alt="Ổ bánh mì nướng lò đá dùng cho trang mẫu tiệm bánh" loading="lazy" data-source="library-057" data-subject="bakery-demo">
+          </div>
+          <h3>Mẫu Landing Page tiệm bánh lò đá</h3>
+          <p>Hiển thị lịch ra lò theo từng khung giờ, bảng giá combo gia đình và nút đặt giữ bánh trực tiếp qua Zalo.</p>
+          <a class="link" href="demos/bakery/index.html" target="_blank" rel="noopener">Mở trang mẫu Tiệm bánh</a>
+        </article>
+
+        <article class="span-4 demo-card">
+          <div class="demo-card__media">
+            <img src="assets/img/photo-m61777177-960.webp" srcset="assets/img/photo-m61777177-500.webp 500w, assets/img/photo-m61777177-960.webp 960w" sizes="(max-width: 1023px) 100vw, 31vw" width="960" height="624" alt="Chồng chăn len dệt tông trung tính dùng cho trang mẫu cửa hàng" loading="lazy" data-source="library-057" data-subject="decor-demo">
+          </div>
+          <h3>Mẫu website cửa hàng nội thất vải sợi</h3>
+          <p>Tích hợp bộ lọc danh mục sản phẩm tức thì không tải lại trang, giá bán rõ ràng và nút hẹn tư vấn tại nhà.</p>
+          <a class="link" href="demos/shop/index.html" target="_blank" rel="noopener">Mở trang mẫu Cửa hàng</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="process" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="proc-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="proc-h">Quy trình làm website trong 3 bước</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Bước 1: Dựng bản nháp trang web trong 24 giờ</h3>
+            <p>Trao đổi 15 phút qua Zalo để lấy thông tin sản phẩm, ảnh chụp điện thoại và bảng giá, sau đó gửi đường link bản nháp để bạn xem trực tiếp.</p>
+            <figure class="mo-pc__visual">
+              <img src="assets/img/photo-c823-960.webp" width="960" height="1371" alt="Khung bố cục giấy xếp lớp minh họa bước lên cấu trúc website" loading="lazy" data-source="library-057" data-subject="step-wireframe">
+            </figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Bước 2: Tối ưu tốc độ và gắn form báo khách 24/7</h3>
+            <p>Nén toàn bộ ảnh sang WebP nhẹ máy, kiểm tra giao diện trên điện thoại và nối biểu mẫu báo đơn trực tiếp về hộp thư điện thoại của bạn.</p>
+            <figure class="mo-pc__visual">
+              <img src="assets/img/photo-m62054123-960.webp" width="960" height="640" alt="Chọn lọc chi tiết bằng tay minh họa bước tối ưu website" loading="lazy" data-source="library-057" data-subject="step-polish">
+            </figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Bước 3: Đưa website lên mạng và bàn giao mã nguồn</h3>
+            <p>Triển khai miễn phí lên Vercel hoặc GitHub Pages, gắn tên miền riêng nếu có, kiểm tra thực tế khi gửi đơn và bảo hành kỹ thuật 30 ngày.</p>
+            <figure class="mo-pc__visual">
+              <img src="assets/img/photo-m189498721-960.webp" width="960" height="640" alt="Khay cà phê sẵn sàng phục vụ minh họa bước bàn giao website vận hành" loading="lazy" data-source="library-057" data-subject="step-launch">
+            </figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section ground-base" id="pricing" aria-labelledby="price-h">
+    <div class="wrap grid">
+      <div class="span-4 stack-4">
+        <h2 id="price-h">Bảng giá thiết kế website trọn gói</h2>
+        <p class="section-body">Thanh toán 50% sau khi duyệt bản nháp đầu tiên và 50% khi website đã chạy ổn định trên đường dẫn chính thức. Không phát sinh phí hosting hàng tháng.</p>
+        <div class="demo-card__media price-visual">
+          <img src="assets/img/photo-m61713028-960.webp" width="960" height="640" alt="Hình ảnh thực tế sản phẩm dùng trên website bán hàng" loading="lazy" data-source="library-057" data-subject="pricing-visual">
+        </div>
+      </div>
+
+      <article class="span-4 start-5 price-card">
+        <div class="stack-4">
+          <div>
+            <h3>Gói Landing Page Cơ Bản</h3>
+            <p class="price-card__num">1.500.000đ</p>
+            <p>Cho 1 sản phẩm, dịch vụ cá nhân hoặc trang chạy quảng cáo.</p>
+          </div>
+          <ul class="checks">
+            <li>1 trang Landing Page 5–6 mục rõ ràng</li>
+            <li>Hiển thị chuẩn trên điện thoại và máy tính</li>
+            <li>Gắn nút Zalo, Messenger và Form báo Email 24/7</li>
+            <li>Deploy miễn phí, bàn giao trong 2 đến 3 ngày</li>
+          </ul>
+        </div>
+        <a class="btn btn--secondary" href="#contact">Chọn gói 1.500.000đ</a>
+      </article>
+
+      <article class="span-4 start-9 price-card price-card--featured">
+        <div class="stack-4">
+          <div>
+            <h3>Gói Website Cửa Hàng</h3>
+            <p class="price-card__num">2.800.000đ</p>
+            <p>Cho quán cà phê, tiệm bánh, spa, nha khoa hoặc dịch vụ cần nhiều mục.</p>
+          </div>
+          <ul class="checks">
+            <li>Trang chủ và tối đa 3 trang con (Bảng giá, Liên hệ)</li>
+            <li>Viết câu chữ mạch lạc, tối ưu ảnh WebP và SEO</li>
+            <li>Gắn bản đồ chỉ đường, giờ mở cửa và đặt lịch</li>
+            <li>Bàn giao 4 đến 5 ngày, bảo hành kỹ thuật 30 ngày</li>
+          </ul>
+        </div>
+        <a class="btn btn--primary" href="#contact">Chọn gói 2.800.000đ</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="faq" aria-labelledby="faq-h">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <h2 id="faq-h">Hỏi đáp về thiết kế website</h2>
+        <p class="section-body">Những điểm chủ cửa hàng thường hỏi trước khi đặt làm trang giới thiệu và bán hàng.</p>
+        <div class="counter__photo">
+          <img src="assets/img/photo-m189498721-960.webp" width="960" height="640" alt="Quầy phục vụ cửa hàng minh họa cho khách hàng ngành dịch vụ" loading="lazy" data-source="library-057" data-subject="faq-visual">
+        </div>
+      </div>
+      <div class="span-6 start-7 faq-stack">
+        <article>
+          <h3>Có phải đóng phí hosting website hàng tháng không?</h3>
+          <p>Không bắt buộc. Website tĩnh HTML hoặc Next.js chạy miễn phí trên Vercel hoặc Cloudflare Pages. Bạn chỉ trả khoảng 300.000đ mỗi năm nếu muốn mua tên miền riêng .com hoặc .vn.</p>
+        </article>
+        <article>
+          <h3>Khách điền form trên website thì tôi nhận báo ở đâu?</h3>
+          <p>Biểu mẫu nối sẵn Web3Forms chạy 24/7. Ngay khi khách gửi yêu cầu, tên, số Zalo và nội dung báo thẳng về email điện thoại của bạn trong vài giây kể cả khi tắt máy tính.</p>
+        </article>
+        <article>
+          <h3>Chưa có ảnh chụp chuyên nghiệp thì có làm website được không?</h3>
+          <p>Được. Bạn chụp sản phẩm bằng điện thoại đủ sáng, tôi sẽ cắt khung đồng bộ, chỉnh sáng cơ bản và nén sang WebP để lên trang vẫn sắc nét.</p>
+        </article>
+        <article>
+          <h3>Sau bàn giao tôi tự đổi giá sản phẩm trên web có dễ không?</h3>
+          <p>Liên hệ và bảng giá được tách gọn riêng. Tôi gửi kèm hướng dẫn 3 phút để bạn tự sửa bất cứ lúc nào, hoặc tôi sửa giúp miễn phí trong 30 ngày bảo hành.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-base" id="contact" aria-labelledby="contact-h" data-section="form">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <h2 id="contact-h">Gửi yêu cầu báo giá làm website</h2>
+        <p class="section-body">Nhắn nhanh ngành hàng và trang mẫu bạn thích. Tôi xem và phản hồi báo giá kèm thời gian bàn giao trong vòng 2 giờ.</p>
+
+        <div class="channel-list">
+          <div class="channel-box">
+            <div>
+              <strong>Chat trực tiếp qua Zalo</strong>
+              <span>Gửi ảnh sản phẩm và nhận bản nháp nhanh nhất</span>
+            </div>
+            <a class="btn btn--primary" data-contact="zalo" href="https://zalo.me/0559898122" target="_blank" rel="noopener">Mở Zalo</a>
+          </div>
+          <div class="channel-box">
+            <div>
+              <strong>Nhắn tin qua Facebook</strong>
+              <span>Trao đổi nhu cầu và xem thêm dự án gần nhất</span>
+            </div>
+            <a class="btn btn--secondary" data-contact="facebook" href="https://www.facebook.com/nguyen.th.19092005/" target="_blank" rel="noopener">Mở Facebook</a>
+          </div>
+        </div>
+
+        <div class="contact-photo">
+          <img src="assets/img/photo-m62054123-960.webp" width="960" height="640" alt="Công đoạn kiểm tra chất lượng trước khi bàn giao dự án website" loading="lazy" data-source="library-057" data-subject="contact-visual">
+        </div>
+      </div>
+
+      <div class="span-6 start-7">
+        <form id="quote-form" class="form" method="post" novalidate aria-labelledby="contact-h">
+          <input type="hidden" name="access_key" value="">
+          <input type="hidden" name="subject" value="[TrHiuz Web] Có khách mới gửi yêu cầu làm web">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="field">
+            <label for="f-name">Tên của bạn hoặc tên cửa hàng</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Ví dụ: Anh Minh - Cà phê Mộc" aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" hidden>Vui lòng nhập tên để tôi tiện xưng hô.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-contact">Số Zalo hoặc Email nhận báo giá</label>
+            <input id="f-contact" name="contact" type="text" autocomplete="tel" required placeholder="Ví dụ: 0912 345 678 hoặc email của bạn" aria-describedby="f-contact-err">
+            <p class="field__error" id="f-contact-err" hidden>Vui lòng nhập số Zalo hoặc địa chỉ email để tôi liên hệ lại.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-package">Gói dịch vụ website bạn quan tâm</label>
+            <select id="f-package" name="package" required aria-describedby="f-package-err">
+              <option value="Gói Cơ Bản (1.500.000đ)">Gói Landing Page Cơ Bản (1.500.000đ)</option>
+              <option value="Gói Website Cửa Hàng (2.800.000đ)">Gói Website Cửa Hàng (2.800.000đ)</option>
+              <option value="Gói Song Ngữ / Theo Yêu Cầu (Từ 4.500.000đ)">Gói Song Ngữ / Theo Yêu Cầu (Từ 4.500.000đ)</option>
+              <option value="Cần tư vấn thêm">Chưa rõ gói nào phù hợp, cần tư vấn</option>
+            </select>
+            <p class="field__error" id="f-package-err" hidden>Vui lòng chọn một gói dịch vụ.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-msg">Ngành hàng và mong muốn cho website</label>
+            <textarea id="f-msg" name="message" rows="2" required placeholder="Ví dụ: Tôi mở tiệm bánh ở Đà Nẵng, cần 1 trang xem menu và khách bấm đặt qua Zalo." aria-describedby="f-msg-err"></textarea>
+            <p class="field__error" id="f-msg-err" hidden>Hãy mô tả ngắn 1 đến 2 dòng về sản phẩm hoặc dịch vụ của bạn.</p>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn btn--primary" type="submit">Nhận báo giá</button>
+          </div>
+          <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+          <p class="t-small section-body">Biểu mẫu gửi thẳng về email của tôi 24/7 và không chia sẻ cho bên thứ ba.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing ground-surface" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta cta-type">
+      <h2 id="close-h">Làm xong website bán hàng trong tuần này</h2>
+      <a class="btn btn--primary btn--xl" href="#contact">Nhận báo giá</a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="square" aria-hidden="true"></span>TrHiuz Web</a>
+          <p class="footer__lede">Thiết kế Landing Page gọn nhẹ tại Việt Nam.</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h4>Dịch vụ</h4>
+          <ul>
+            <li><a href="#services">Hạng mục nhận làm</a></li>
+            <li><a href="#pricing">Bảng giá trọn gói</a></li>
+            <li><a href="en/index.html" lang="en">English version</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h4>Mẫu web</h4>
+          <ul>
+            <li><a href="demos/cafe/index.html" target="_blank" rel="noopener">Quán cà phê</a></li>
+            <li><a href="demos/bakery/index.html" target="_blank" rel="noopener">Tiệm bánh</a></li>
+            <li><a href="demos/shop/index.html" target="_blank" rel="noopener">Cửa hàng vải sợi</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h4>Thông tin</h4>
+          <ul>
+            <li><a href="#process">Quy trình 3 bước</a></li>
+            <li><a href="#faq">Hỏi đáp</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h4>Liên hệ</h4>
+          <ul>
+            <li><a data-contact="zalo" href="https://zalo.me/0559898122" target="_blank" rel="noopener">Zalo trực tiếp</a></li>
+            <li><a data-contact="facebook" href="https://www.facebook.com/nguyen.th.19092005/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="#contact">Gửi form báo giá</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 TrHiuz Web &nbsp; <a href="privacy.html">Chính sách bảo mật</a></span>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/moments/moments.js"></script>
+<script type="module" src="assets/contact-form.js"></script>
+</body>
+</html>

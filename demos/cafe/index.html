@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="vi" data-type="place" data-radius="soft" data-ground="sand" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5efe6">
+<title>Xưởng Cà Phê Mộc — Rang xay thủ công tại Đà Nẵng (Trang mẫu)</title>
+<meta name="description" content="Trang mẫu Landing Page cho quán cà phê rang xay thủ công: thực đơn rõ giá, giờ mở cửa và đặt bàn nhanh qua Zalo.">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Manrope:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/system.css">
+<link rel="stylesheet" href="../../assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f5efe6;
+  --p-surface: #eae0d2;
+  --p-ink: #241e18;
+  --p-ink-2: #5e5245;
+  --p-line: rgba(36, 30, 24, .14);
+  --p-action: #6f3f21;
+  --p-action-ink: #f5efe6;
+  --f-display: 'Lora', Georgia, serif;
+  --f-text: 'Manrope', system-ui, sans-serif;
+}
+.demo-banner {
+  background: var(--p-ink);
+  color: var(--p-bg);
+  font-size: 0.88rem;
+  padding: 10px 16px;
+  text-align: center;
+}
+.demo-banner a { color: #f5d8bd; text-decoration: underline; margin-left: 8px; }
+.menu-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--p-line); }
+.menu-list li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--p-line); }
+.photo-box { border-radius: 14px; overflow: hidden; background: var(--p-surface); aspect-ratio: 4/3; }
+.photo-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+</style>
+</head>
+<body>
+<div class="demo-banner">
+  Đây là trang mẫu ngành F&amp;B do TrHiuz Web thực hiện. <a href="../../index.html?demo=cafe#contact">Đặt làm trang tương tự cho quán của bạn</a>
+</div>
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#">Xưởng Cà Phê Mộc</a>
+    <nav class="nav__links" aria-label="Điều hướng">
+      <div class="nav__item"><a class="nav__link" href="#thuc-don">Thực đơn</a></div>
+      <div class="nav__item"><a class="nav__link" href="#rang-xay">Hạt rang</a></div>
+      <div class="nav__item"><a class="nav__link" href="#gio-mo-cua">Địa chỉ &amp; Giờ mở</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="../../index.html?demo=cafe#contact">Đặt làm web giống mẫu này</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Mở menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="section hero hero--split">
+    <div class="wrap grid">
+      <div class="span-6 stack-5 hero__copy">
+        <h1>Cà phê rang mộc mỗi sáng, pha máy và pha phin đúng vị</h1>
+        <p class="t-lead">Hạt Arabica Cầu Đất và Robusta Đắk Lắk rang theo mẻ nhỏ 5kg mỗi thứ Ba và thứ Sáu. Mở cửa từ 6:30 sáng tại quận Hải Châu.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#thuc-don">Xem thực đơn hôm nay</a>
+          <a class="btn btn--ghost" href="#gio-mo-cua">Xem địa chỉ quán</a>
+        </div>
+      </div>
+      <div class="span-6">
+        <div class="photo-box" style="aspect-ratio: 4/5;">
+          <img src="../../assets/img/photo-m61714648-960.webp" width="960" height="1432" alt="Rót cà phê espresso vào tách sứ tại quầy gỗ" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="thuc-don">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <h2>Thực đơn tại quầy</h2>
+        <p class="t-lead">Tất cả đồ uống pha trực tiếp từ hạt rang trong vòng 10 ngày. Hỗ trợ đổi sữa hạt không tính thêm phụ phí.</p>
+        <div class="photo-box">
+          <img src="../../assets/img/photo-m61713028-960.webp" width="960" height="640" alt="Chiết xuất espresso từ tay cầm không đáy" loading="lazy">
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <ul class="menu-list">
+          <li><span><strong>Cà phê đen / sữa đá truyền thống</strong><br><small class="muted">Robusta rang vừa, ủ phin chậm</small></span><strong>29.000đ</strong></li>
+          <li><span><strong>Bạc xỉu kem muối</strong><br><small class="muted">Sữa tươi thanh trùng, lớp kem đánh tay</small></span><strong>38.000đ</strong></li>
+          <li><span><strong>Americano nóng / đá</strong><br><small class="muted">100% Arabica Cầu Đất, hậu vị ngọt</small></span><strong>35.000đ</strong></li>
+          <li><span><strong>Latte / Cappuccino</strong><br><small class="muted">Double shot espresso và sữa đánh mịn</small></span><strong>45.000đ</strong></li>
+          <li><span><strong>Cold Brew cam vàng</strong><br><small class="muted">Ủ lạnh 16 tiếng cùng vỏ cam tươi</small></span><strong>49.000đ</strong></li>
+          <li><span><strong>Túi hạt rang nguyên chất 250g</strong><br><small class="muted">Xay miễn phí theo cỡ phin, pha máy hoặc Pour-over</small></span><strong>135.000đ</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rang-xay">
+    <div class="wrap grid">
+      <div class="span-6">
+        <div class="photo-box">
+          <img src="../../assets/img/photo-m62054123-960.webp" width="960" height="640" alt="Chọn lọc hạt cà phê nhân xanh bằng tay trước khi rang" loading="lazy">
+        </div>
+      </div>
+      <div class="span-5 start-8 stack-4">
+        <h2>Lọc hạt bằng tay trước mỗi mẻ rang</h2>
+        <p class="t-lead">Mỗi bao nhân xanh đều được nhặt bỏ hạt vỡ, hạt sâu để ly cà phê giữ vị sạch và không gắt cổ. Nhận giao túi hạt nội thành trong 2 giờ.</p>
+        <p class="muted">Đặt giao hạt hoặc giữ bàn nhóm 6–10 người trực tiếp qua Zalo của quán.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="gio-mo-cua">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <h2>Ghé quán hôm nay</h2>
+        <p class="t-lead">42 Đường Lê Lợi, Hải Châu, Đà Nẵng.</p>
+        <p class="muted">Có chỗ để xe máy miễn phí trước sân, Wi-Fi mạnh và ổ cắm từng bàn cho khách làm việc.</p>
+      </div>
+      <div class="span-6 start-7">
+        <dl class="hours" data-tz="Asia/Ho_Chi_Minh">
+          <dt data-day="1">Thứ 2</dt><dd data-day="1">06:30 – 21:30</dd>
+          <dt data-day="2">Thứ 3</dt><dd data-day="2">06:30 – 21:30</dd>
+          <dt data-day="3">Thứ 4</dt><dd data-day="3">06:30 – 21:30</dd>
+          <dt data-day="4">Thứ 5</dt><dd data-day="4">06:30 – 21:30</dd>
+          <dt data-day="5">Thứ 6</dt><dd data-day="5">06:30 – 22:00</dd>
+          <dt data-day="6">Thứ 7</dt><dd data-day="6">07:00 – 22:00</dd>
+          <dt data-day="0">Chủ nhật</dt><dd data-day="0">07:00 – 21:30</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="../../assets/system.js"></script>
+</body>
+</html>

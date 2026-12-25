@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="vi" data-type="product" data-radius="soft" data-ground="sand" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f1ec">
+<title>Nội Thất Vải Sợi Mây — Chăn dệt, rèm linen và đồ trang trí (Trang mẫu)</title>
+<meta name="description" content="Trang mẫu Landing Page cửa hàng bán sản phẩm decor & vải sợi: bộ lọc sản phẩm trực tiếp, bảng kích thước và tư vấn tại nhà.">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/system.css">
+<link rel="stylesheet" href="../../assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f3f1ec;
+  --p-surface: #e6e2d8;
+  --p-ink: #1f221d;
+  --p-ink-2: #585c54;
+  --p-line: rgba(31, 34, 29, .14);
+  --p-action: #2e5b44;
+  --p-action-ink: #f3f1ec;
+  --f-display: 'Manrope', system-ui, sans-serif;
+  --f-text: 'Manrope', system-ui, sans-serif;
+}
+.demo-banner { background: var(--p-ink); color: var(--p-bg); font-size: 0.88rem; padding: 10px 16px; text-align: center; }
+.demo-banner a { color: #b7dfc9; text-decoration: underline; margin-left: 8px; }
+.photo-box { border-radius: 14px; overflow: hidden; background: var(--p-surface); aspect-ratio: 4/3; }
+.photo-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 10px; }
+.filter-btn { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--p-line); background: var(--p-bg); color: var(--p-ink); cursor: pointer; font: inherit; font-size: 0.92rem; }
+.filter-btn[aria-pressed="true"] { background: var(--p-action); color: var(--p-action-ink); border-color: var(--p-action); }
+.prod-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+.prod-card { background: var(--p-bg); border: 1px solid var(--p-line); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.prod-card[hidden] { display: none; }
+@media (max-width: 900px) { .prod-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="demo-banner">
+  Đây là trang mẫu Cửa hàng sản phẩm có bộ lọc danh mục do TrHiuz Web thực hiện. <a href="../../index.html?demo=shop#contact">Đặt làm trang tương tự cho shop của bạn</a>
+</div>
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#">Vải Sợi Mây</a>
+    <nav class="nav__links" aria-label="Điều hướng">
+      <div class="nav__item"><a class="nav__link" href="#san-pham">Sản phẩm</a></div>
+      <div class="nav__item"><a class="nav__link" href="#chat-lieu">Chất liệu</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="../../index.html?demo=shop#contact">Đặt làm web giống mẫu này</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Mở menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="section hero hero--split">
+    <div class="wrap grid">
+      <div class="span-6 stack-5 hero__copy">
+        <h1>Chăn len dệt, gối linen và đèn bàn tông ấm cho căn hộ hiện đại</h1>
+        <p class="t-lead">Vải dệt sợi tự nhiên thoáng khí, dễ giặt máy và bền màu. Giao mẫu vải tận nơi miễn phí tại TP.HCM và Hà Nội trước khi đặt may theo kích thước.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#san-pham">Xem sản phẩm &amp; lọc theo nhóm</a>
+        </div>
+      </div>
+      <div class="span-6">
+        <div class="photo-box">
+          <img src="../../assets/img/photo-m61777177-960.webp" width="960" height="624" alt="Chồng chăn len dệt tông trung tính trên bàn gỗ" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="san-pham">
+    <div class="wrap stack-5">
+      <div class="section-head">
+        <h2>Danh mục sản phẩm sẵn hàng</h2>
+        <p class="t-lead">Bấm chọn nhóm sản phẩm để lọc nhanh mà không cần tải lại trang.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Lọc sản phẩm">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Tất cả (6)</button>
+        <button class="filter-btn" type="button" data-filter="chan" aria-pressed="false">Chăn &amp; Gối</button>
+        <button class="filter-btn" type="button" data-filter="den" aria-pressed="false">Đèn &amp; Gốm</button>
+        <button class="filter-btn" type="button" data-filter="rem" aria-pressed="false">Rèm đặt may</button>
+      </div>
+
+      <div class="prod-grid" id="prod-grid">
+        <article class="prod-card" data-cat="chan">
+          <strong>Chăn len dệt sóng 150x200cm</strong>
+          <span class="muted">Màu xám ghi / xanh cốm nhạt · Cotton pha len</span>
+          <strong>890.000đ</strong>
+        </article>
+        <article class="prod-card" data-cat="chan">
+          <strong>Bộ 2 vỏ gối tựa linen 45x45cm</strong>
+          <span class="muted">Khóa kéo ẩn, vải dệt dày 240gsm</span>
+          <strong>320.000đ</strong>
+        </article>
+        <article class="prod-card" data-cat="den">
+          <strong>Đèn ngủ thân gốm men kem</strong>
+          <span class="muted">Kèm bóng LED ánh vàng ấm 2700K</span>
+          <strong>1.150.000đ</strong>
+        </article>
+        <article class="prod-card" data-cat="rem">
+          <strong>Rèm cửa linen cản sáng 75%</strong>
+          <span class="muted">Đo và may theo chiều cao trần thực tế</span>
+          <strong>480.000đ / mét ngang</strong>
+        </article>
+        <article class="prod-card" data-cat="den">
+          <strong>Khay gốm đựng đồ đầu giường</strong>
+          <span class="muted">Men mờ thủ công, kích thước 22x12cm</span>
+          <strong>240.000đ</strong>
+        </article>
+        <article class="prod-card" data-cat="rem">
+          <strong>Rèm voan trắng lọc nắng nhẹ</strong>
+          <span class="muted">Giặt máy không nhăn, kèm thanh treo</span>
+          <strong>290.000đ / mét ngang</strong>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="chat-lieu">
+    <div class="wrap grid">
+      <div class="span-5 stack-4">
+        <h2>Chọn bảng màu và chất liệu tại nhà</h2>
+        <p class="t-lead">Gửi kích thước khung cửa hoặc ảnh phòng khách qua Zalo để nhận bộ mẫu vải thực tế và báo giá trong ngày.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="../../index.html?demo=shop#contact">Đặt làm website bán hàng giống mẫu này</a>
+          <a class="btn btn--ghost" href="../../index.html#demos">Quay lại trang Portfolio</a>
+        </div>
+      </div>
+      <div class="span-6 start-7">
+        <div class="photo-box">
+          <img src="../../assets/img/photo-d88-960.webp" width="960" height="1312" alt="Đèn bàn gốm men kem dưới ánh nắng chiều" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="../../assets/system.js"></script>
+<script>
+const btns = [...document.querySelectorAll('.filter-btn')];
+const cards = [...document.querySelectorAll('.prod-card')];
+btns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const f = btn.dataset.filter;
+    btns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    cards.forEach((c) => {
+      c.hidden = f !== 'all' && c.dataset.cat !== f;
+    });
+  });
+});
+</script>
+</body>
+</html>

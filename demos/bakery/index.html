@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi" data-type="place" data-radius="soft" data-ground="sand" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f2e8">
+<title>Tiệm Bánh Lò Đá An — Bánh mì men tự nhiên nướng mỗi sáng (Trang mẫu)</title>
+<meta name="description" content="Trang mẫu Landing Page tiệm bánh thủ công: lịch ra lò trong ngày, bảng giá combo đặt trước và nút đặt giao nhanh.">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Manrope:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/system.css">
+<link rel="stylesheet" href="../../assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f7f2e8;
+  --p-surface: #ece3d2;
+  --p-ink: #27211a;
+  --p-ink-2: #615445;
+  --p-line: rgba(39, 33, 26, .14);
+  --p-action: #8c4a1c;
+  --p-action-ink: #f7f2e8;
+  --f-display: 'Lora', Georgia, serif;
+  --f-text: 'Manrope', system-ui, sans-serif;
+}
+.demo-banner { background: var(--p-ink); color: var(--p-bg); font-size: 0.88rem; padding: 10px 16px; text-align: center; }
+.demo-banner a { color: #f5d8bd; text-decoration: underline; margin-left: 8px; }
+.photo-box { border-radius: 14px; overflow: hidden; background: var(--p-surface); aspect-ratio: 4/3; }
+.photo-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bake-table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+.bake-table th, .bake-table td { text-align: left; padding: 14px 8px; border-bottom: 1px solid var(--p-line); }
+.bake-table th { font-weight: 600; color: var(--p-ink-2); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<div class="demo-banner">
+  Đây là trang mẫu Tiệm bánh do TrHiuz Web thực hiện. <a href="../../index.html?demo=bakery#contact">Đặt làm trang tương tự cho tiệm của bạn</a>
+</div>
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="nav__logo" href="#">Tiệm Bánh Lò Đá An</a>
+    <nav class="nav__links" aria-label="Điều hướng">
+      <div class="nav__item"><a class="nav__link" href="#lich-ra-lo">Lịch ra lò</a></div>
+      <div class="nav__item"><a class="nav__link" href="#quy-trinh-u">Men tự nhiên</a></div>
+      <div class="nav__item"><a class="nav__link" href="#dat-banh">Đặt bánh trước</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="../../index.html?demo=bakery#contact">Đặt làm web giống mẫu này</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Mở menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="section hero hero--split">
+    <div class="wrap grid">
+      <div class="span-6 stack-5 hero__copy">
+        <h1>Bánh mì sourdough ủ lạnh 18 tiếng, nướng lò đá lúc 7 giờ sáng</h1>
+        <p class="t-lead">Chỉ dùng bột mì hữu cơ, nước lọc, muối biển và men nuôi tự nhiên. Không chất bảo quản, không phụ gia làm nở nhanh.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#lich-ra-lo">Xem lịch ra lò &amp; giá</a>
+          <a class="btn btn--ghost" href="#dat-banh">Đặt giữ bánh</a>
+        </div>
+      </div>
+      <div class="span-6">
+        <div class="photo-box">
+          <img src="../../assets/img/photo-m33603672-1200.webp" width="1200" height="795" alt="Ổ bánh mì lúa mạch rắc hạt vừa nướng trên sàn đá" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="lich-ra-lo">
+    <div class="wrap stack-5">
+      <div class="section-head">
+        <h2>Lịch ra lò mỗi ngày và bảng giá</h2>
+        <p class="t-lead">Mỗi khung giờ chỉ ra 15–20 ổ. Khách đặt trước trước 18:00 hôm trước được giữ phần và cắt lát theo yêu cầu.</p>
+      </div>
+      <table class="bake-table">
+        <thead>
+          <tr><th>Khung giờ</th><th>Loại bánh</th><th>Trọng lượng</th><th>Giá bán</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>07:00</td><td>Sourdough Nguyên Bản (vỏ giòn, ruột mềm ẩm)</td><td>650g</td><td>85.000đ</td></tr>
+          <tr><td>07:30</td><td>Bánh mì lúa mạch đen hạt bí &amp; óc chó</td><td>600g</td><td>105.000đ</td></tr>
+          <tr><td>09:00</td><td>Baguette truyền thống vỏ mỏng</td><td>280g</td><td>32.000đ</td></tr>
+          <tr><td>14:00</td><td>Combo gia đình (1 Sourdough + 2 Baguette + bơ tỏi)</td><td>Set 3 món</td><td>165.000đ</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section" id="quy-trinh-u">
+    <div class="wrap grid">
+      <div class="span-6">
+        <div class="photo-box">
+          <img src="../../assets/img/photo-m37164269-1200.webp" width="1200" height="896" alt="Bột bánh mì đang ủ trong rổ mây thủ công" loading="lazy">
+        </div>
+      </div>
+      <div class="span-5 start-8 stack-4">
+        <h2>Ủ chậm trong rổ mây suốt một đêm</h2>
+        <p class="t-lead">Quá trình lên men chậm giúp phân giải gluten tự nhiên, dễ tiêu hóa hơn và giữ bánh thơm mềm 3 ngày ở nhiệt độ phòng.</p>
+        <div class="photo-box">
+          <img src="../../assets/img/photo-m33603558-1200.webp" width="1200" height="795" alt="Khay bánh mì tròn nướng trong lò đá cửa sắt" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="dat-banh">
+    <div class="wrap stack-4">
+      <h2>Giữ bánh nóng cho sáng mai</h2>
+      <p class="t-lead">Nhắn tên loại bánh, khung giờ lấy và địa chỉ nhận qua Zalo tiệm. Giao nội thành đồng giá 20.000đ.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="../../index.html?demo=bakery#contact">Đặt làm website cho tiệm của bạn</a>
+        <a class="btn btn--ghost" href="../../index.html#demos">Quay lại trang Portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="../../assets/system.js"></script>
+</body>
+</html>
